@@ -1,0 +1,8 @@
+cryptography>=42
+flask>=3.0
+aiosmtpd>=1.4
+pypdf>=4
+openpyxl>=3.1
+# tests
+pytest>=8
+python-docx>=1.1

@@ -1,0 +1,24 @@
+{
+  "internal_domains": ["acme.example"],
+  "partner_domains": ["auditor.example"],
+  "blocked_domains": ["mailinator.com", "tempmail.example"],
+  "bulk_threshold": 10,
+  "block_unreadable": {"internal": false, "partner": true, "external": true},
+  "encrypt_min_severity": 2,
+  "labels": {
+    "private_key":         {"severity": 4, "internal": "warn", "partner": "block", "external": "block"},
+    "cloud_key":           {"severity": 4, "internal": "warn", "partner": "block", "external": "block"},
+    "api_token":           {"severity": 4, "internal": "warn", "partner": "block", "external": "block"},
+    "password":            {"severity": 3, "internal": "warn", "partner": "warn",  "external": "block"},
+    "payment_card":        {"severity": 3, "internal": "log",  "partner": "warn",  "external": "block", "bulk": "block"},
+    "bvn":                 {"severity": 3, "internal": "log",  "partner": "log",   "external": "block", "bulk": "block"},
+    "nin":                 {"severity": 3, "internal": "log",  "partner": "log",   "external": "block", "bulk": "block"},
+    "bank_account":        {"severity": 2, "internal": "log",  "partner": "log",   "external": "warn",  "bulk": "block"},
+    "iban":                {"severity": 2, "internal": "log",  "partner": "log",   "external": "warn",  "bulk": "block"},
+    "us_ssn":              {"severity": 3, "internal": "log",  "partner": "warn",  "external": "block", "bulk": "block"},
+    "email":               {"severity": 1, "internal": "log",  "partner": "log",   "external": "log",   "bulk": "warn", "bulk_severity": 2},
+    "phone_ng":            {"severity": 1, "internal": "log",  "partner": "log",   "external": "log",   "bulk": "warn", "bulk_severity": 2},
+    "marker_restricted":   {"severity": 3, "internal": "log",  "partner": "warn",  "external": "block"},
+    "marker_confidential": {"severity": 2, "internal": "log",  "partner": "log",   "external": "warn"}
+  }
+}
