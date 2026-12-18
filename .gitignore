@@ -1,0 +1,12 @@
+dlp-data/
+*.dlpkey
+*.dlppub
+*.dlpx
+*.key
+*.pem
+*.eml
+audit.jsonl
+.env
+.venv/
+__pycache__/
+.pytest_cache/
